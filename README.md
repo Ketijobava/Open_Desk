@@ -2,6 +2,11 @@
 
 OpenDesk is a responsive student help platform built with React, TypeScript, Vite, Tailwind CSS, and React Router. Students can post anonymous questions, browse peer requests, answer questions, switch between light and dark themes, and use the interface in English or Georgian.
 
+## Links
+
+- Source code: https://github.com/Ketijobava/Open_Desk
+- Live site: https://ketijobava.github.io/Open_Desk/
+
 ## Features
 
 - Multi-page React app with Home, Login, Ask, Browse, Dashboard, and Question Details pages
