@@ -1,20 +1,62 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# OpenDesk
 
-# Run and deploy your AI Studio app
+OpenDesk is a responsive student help platform built with React, TypeScript, Vite, Tailwind CSS, and React Router. Students can post anonymous questions, browse peer requests, answer questions, switch between light and dark themes, and use the interface in English or Georgian.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/98469d20-b0fe-4d0f-980f-47f9d902d89a
+- Multi-page React app with Home, Login, Ask, Browse, Dashboard, and Question Details pages
+- Functional components with React Hooks
+- Navigation with React Router
+- Axios-based data service for questions and answers
+- Local Storage for user session, theme, language, questions, and responses
+- Light and dark themes
+- English and Georgian language switcher
+- Animated page sections and modal policy window
+- Responsive layout for desktop, tablet, and mobile screens
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- React
+- TypeScript
+- Vite
+- React Router
+- Axios
+- Tailwind CSS
+- Motion
+- Lucide React
 
+## Getting Started
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
+npm run dev
+```
+
+The development server runs on:
+
+```text
+http://localhost:3000
+```
+
+## Build
+
+```bash
+npm run build
+```
+
+## Project Structure
+
+```text
+src/
+  components/   Reusable interface components
+  context/      Auth, theme, and language providers
+  data/         Categories and translations
+  hooks/        Shared React hooks
+  pages/        Route-level pages
+  services/     Axios API service
+  types.ts      Shared TypeScript types
+```
+
+## Notes
+
+The app stores demo data in Local Storage so it can be reviewed without a separate backend.

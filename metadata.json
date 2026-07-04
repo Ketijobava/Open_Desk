@@ -1,6 +1,0 @@
-{
-  "name": "OpenDesk",
-  "description": "An anonymous student Q&A and peer-support platform.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
