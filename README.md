@@ -30,6 +30,28 @@ OpenDesk is a responsive student help platform built with React, TypeScript, Vit
 - Motion
 - Lucide React
 
+## Screenshots
+
+### Home
+
+![OpenDesk home page](screenshots/home.png)
+
+### Sign In
+
+![OpenDesk sign in page](screenshots/login.png)
+
+### Browse Feed
+
+![OpenDesk browse feed page](screenshots/browse.png)
+
+### Dashboard
+
+![OpenDesk dashboard page](screenshots/dashboard.png)
+
+### Ask Question
+
+![OpenDesk ask question page](screenshots/ask.png)
+
 ## Getting Started
 
 ```bash
